@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GROW Model Courageous Conversations</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+}
+.container {
+    width: 680px;
+    height: 600px;
+    background-color: #F2F2F2;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+h1 {
+    font-size: 20px;
+    color: #08093E;
+    margin-bottom: 10px;
+}
+.accordion {
+    background-color: #08093E;
+    color: #FFFFFF;
+    cursor: pointer;
+    padding: 14px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 16px;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+.accordion:hover {
+    background-color: #0A0c4F;
+}
+.panel {
+    padding: 14px;
+    display: none;
+    background-color: #FFFFFF;
+    color: #161617;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+.panel h2 {
+    font-size: 16px;
+    color: #12195B;
+}
+.panel p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+ul {
+    padding-left: 18px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Courageous Conversations Using the GROW Coaching Model</h1>
+
+<button class="accordion">Key Steps in the GROW Model</button>
+<div class="panel">
+<h2>Structuring a Courageous Coaching Conversation</h2>
+<ul>
+<li><strong>Goal:</strong> Clarify what the person needs to achieve or change.</li>
+<li><strong>Reality:</strong> Explore what is currently happening, using facts and examples.</li>
+<li><strong>Options:</strong> Discuss possible actions or approaches without judgement.</li>
+<li><strong>Will (Way Forward):</strong> Agree on specific actions, ownership, and timeframes.</li>
+</ul>
+<p>The GROW model supports constructive conversations by encouraging responsibility, reflection, and commitment.</p>
+</div>
+
+<button class="accordion">Scenario 1: Addressing Microaggression</button>
+<div class="panel">
+<h2>Conversation with John</h2>
+<p><strong>Goal:</strong> Ensure respectful behaviour and inclusive communication within the team.</p>
+<p><strong>Reality:</strong> During a recent team interaction, comments made towards Andrew reflected assumptions that made him uncomfortable.</p>
+<p><strong>Options:</strong> Consider how feedback can be delivered respectfully and how inclusive language can be practised.</p>
+<p><strong>Will (Way Forward):</strong> What specific steps will you take to ensure your communication supports inclusion?</p>
+</div>
+
+<button class="accordion">Scenario 2: Missed Deadlines</button>
+<div class="panel">
+<h2>Conversation with Jasmine</h2>
+<p><strong>Goal:</strong> Improve reliability in meeting deadlines to support team delivery.</p>
+<p><strong>Reality:</strong> Several deadlines have been missed over recent months, affecting the workflow of others.</p>
+<p><strong>Options:</strong> Explore workload management strategies, prioritisation, or support that may assist.</p>
+<p><strong>Will (Way Forward):</strong> What actions will you commit to so deadlines are met consistently?</p>
+</div>
+</div>
+
+<script>
+var acc = document.getElementsByClassName("accordion");
+for (var i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    var panel = this.nextElementSibling;
+    panel.style.display = panel.style.display === "block" ? "none" : "block";
+  });
+}
+</script>
+</body>
+</html>
